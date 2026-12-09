@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Privacy · Vince</title>
+<meta name="description" content="Privacy policy of the Vince app for iPhone and iPad.">
+<link rel="canonical" href="https://withequilibrium.github.io/vince/en/privacy/">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="icon" type="image/png" href="../../icon-512.png">
+<link rel="alternate" hreflang="it" href="https://withequilibrium.github.io/vince/it/privacy/"><link rel="alternate" hreflang="en" href="https://withequilibrium.github.io/vince/en/privacy/"><link rel="alternate" hreflang="x-default" href="https://withequilibrium.github.io/vince/it/privacy/">
+<style>
+:root{--ground:#F2F2F7;--surface:#FFFFFF;--line:#E3E3E8;--ink:#1C1C1E;--muted:#5F5F66;--signal:#0060DF}
+@media (prefers-color-scheme: dark){:root{--ground:#0E0E10;--surface:#1C1C1E;--line:#2E2E32;--ink:#F2F2F7;--muted:#AEAEB2;--signal:#6AAEFF}}
+*{box-sizing:border-box}
+html{background:var(--ground);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,sans-serif;padding:max(20px,env(safe-area-inset-top)) 20px max(36px,env(safe-area-inset-bottom))}
+.top,main,footer{max-width:680px;margin:0 auto}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:30px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:800 21px/1 ui-rounded,"SF Pro Rounded",-apple-system,system-ui,sans-serif}
+.brand img{border-radius:9px;border:1px solid var(--line)}
+.langs{display:flex;gap:2px}
+.langs a{color:var(--muted);text-decoration:none;font-weight:650;font-size:14px;padding:6px 10px;border-radius:999px;border:1px solid transparent}
+.langs a[aria-current]{color:var(--ink);background:var(--surface);border-color:var(--line)}
+h1{font:800 clamp(30px,7vw,38px)/1.12 ui-rounded,"SF Pro Rounded",-apple-system,system-ui,sans-serif;letter-spacing:-.5px;margin:0 0 8px}
+h2{font:750 21px/1.3 ui-rounded,"SF Pro Rounded",-apple-system,system-ui,sans-serif;margin:36px 0 8px}
+h3{font-size:17px;line-height:1.4;margin:24px 0 4px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 26px}
+.lead{font-size:19px;margin:0 0 8px}
+p,li{margin:0 0 12px}
+ul{padding-left:22px;margin:0 0 12px}
+a{color:var(--signal);text-underline-offset:2px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px 20px 8px;margin:0 0 10px}
+.box h2{margin-top:0}
+.cards{display:grid;gap:12px;margin:22px 0}
+.card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 18px;color:var(--ink);text-decoration:none}
+.card b{display:block;font-size:18px;margin-bottom:2px}
+.card span{color:var(--muted);font-size:15px}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer p{margin:0 0 6px}
+footer a{color:var(--muted)}
+.skip{position:absolute;left:12px;top:-60px;background:var(--surface);color:var(--ink);border:2px solid var(--signal);border-radius:12px;padding:10px 14px;z-index:10;text-decoration:none;font-weight:700}
+.skip:focus{top:12px}
+a:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:6px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="../../"><img src="../../icon-512.png" alt="" width="36" height="36"><span>Vince</span></a>
+  <nav class="langs" aria-label="Language"><a href="../../it/privacy/" hreflang="it" lang="it">IT</a><a href="../../en/privacy/" hreflang="en" lang="en" aria-current="page">EN</a></nav>
+</header>
+<main id="main">
+<h1>Privacy policy</h1>
+<p class="meta">Vince app for iPhone and iPad · last updated: 8 December 2026</p>
+
+<section class="box">
+<h2>In short</h2>
+<ul>
+<li>Your data stays on your iPhone or iPad and in your iCloud. We don't see it: we have no servers for your data and there's no account to create.</li>
+<li>The assistant uses Claude, Anthropic's AI, with your own key. Before any data leaves, Vince asks for your permission, and you can withdraw it at any time.</li>
+<li>Health notes are end-to-end encrypted in iCloud and are left out of the automatic copies.</li>
+<li>The Anthropic key and the Interactive Brokers token stay only in the device's keychain.</li>
+<li>No ads, no usage statistics, no tracking.</li>
+<li>We receive data only if you write to us.</li>
+</ul>
+</section>
+
+<h2>1. Who is responsible</h2>
+<p>Equilibrium Strategies Sagl, Via Calprino 19, 6900 Paradiso, Switzerland ("we"). For any privacy question, write to <a href="mailto:info@equilibrium.swiss">info@equilibrium.swiss</a>.</p>
+<p>This policy explains which data the Vince app processes and how, under the Swiss Federal Act on Data Protection (FADP) and the EU General Data Protection Regulation (GDPR). The app is in Italian: paths such as "Impostazioni › Assistente AI" (Settings › AI assistant) are reached from the app's Menu.</p>
+
+<h2>2. Data on your device</h2>
+<p>Vince stores on your iPhone or iPad what you enter and what it reads from your documents:</p>
+<ul>
+<li>your profile: name, date of birth, citizenship, where you live, family, work and income, pension, health insurance and, if you write them, health notes;</li>
+<li>accounts with their balances and balance history, homes and other properties (with address, mortgage and tenants) and other assets;</li>
+<li>income and expenses, deadlines and appointments;</li>
+<li>documents, with their files, the text read from them and previews, and the cards in the Archive;</li>
+<li>conversations with Vince, with their attachments, and the facts Vince keeps in memory;</li>
+<li>the news found by the Observatory ("Osservatorio novità") and your settings.</li>
+</ul>
+<p>The text of documents, including photographed or scanned ones, is read on the device. If you turn on the app lock with Face ID, Touch ID or the passcode, iOS does the recognition: the app never receives any biometric data.</p>
+<p>Before an update that changes the data format, and before a restore, an import or "Delete all data", the app makes a safety copy of the database on the device and keeps the last five. As with any app, data on the device is part of the iPhone or iPad backup, if you have it turned on; the key and the token are not.</p>
+
+<h2>3. Data in your iCloud</h2>
+<p>If iCloud is turned on on the device, Vince syncs its whole database with the app's private database in your iCloud, tied to your Apple Account, and from there with your other devices signed in with the same Apple Account. Without iCloud, data stays only on the device.</p>
+<ul>
+<li>iCloud encrypts data in transit and on Apple's servers. Health notes are also end-to-end encrypted: the keys are in your iCloud Keychain and not even Apple can read them.</li>
+<li><b>Automatic copies.</b> Every day you use Vince, a full copy of the database goes to your iCloud Drive, in the "Vince – copie" folder (Files app › iCloud Drive › Vince). Vince keeps the last 14. The copies include document files but not health notes. If iCloud Drive is off, the copy stays on the device.</li>
+<li><b>Manual backup.</b> With "Esporta backup" (Export backup, in Settings › Data and sync) you create a file with all your data, not encrypted, and save it wherever you choose.</li>
+</ul>
+<p>We have no access to this data: it never goes through any server of ours. iCloud is an Apple service, governed by Apple's terms and <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</p>
+
+<h2>4. The assistant: what is sent to Anthropic</h2>
+<p>Vince's assistant uses Claude, the AI made by Anthropic PBC (United States), with a Claude API key that you create on Anthropic's website. Without a key the app still works: you enter and look up your data by hand.</p>
+<p><b>Permission first.</b> Before sending any data to Anthropic, Vince shows you which data is sent and when, and asks for your permission ("Consenti", Allow, or "Non ora", Not now). It asks before saving the key and, if you already used Vince with a key, once after the update. Like the key, permission applies to the device where you give it: on another iPhone or iPad, Vince asks again. You can withdraw it at any time in Settings › AI assistant ("Ritira il permesso", Withdraw permission), or remove the key: from then on, nothing is sent.</p>
+<p>With your permission, data is sent only in these cases:</p>
+<ul>
+<li><b>Chat with Vince, "Racconta a Vince" (Tell Vince) and the box that opens when you tap Vince</b>: what you write, the text and links you send it with Share and the documents you attach; your profile, health notes included; the data you have recorded (accounts and balances, homes, assets, income and expenses, deadlines, list and summaries of documents, document requests, memory, Archive cards, news found, conversation summaries and the overview); the documents Vince opens from the archive when it needs them to answer you. With "Compila con l'assistente" (Fill in with the assistant), during the initial setup, what you write and the data entered so far are sent.</li>
+<li><b>Document analysis</b> (on by default, can be turned off in Settings › AI assistant): each document you import is sent in full, so that Vince can classify it and extract amounts and deadlines, together with a summary of your recorded data to link it: your profile (name, citizenship, town and country of residence, occupation, employer, income and health insurance), your accounts with IBAN and balances, your homes with address, rent, IMU and mortgage, your other assets with their value, your income and expenses with provider, amount, contract number and notice date, open deadlines, the titles of your cards and the documents you are waiting for. Health notes are not sent.</li>
+<li><b>Bank statements</b>: when you import one, the statement, the account you choose and one sentence about your situation (citizenship, country and canton of residence, countries of your homes and accounts) are sent.</li>
+<li><b>Observatory</b> (on its own, at the frequency chosen in Settings › Osservatorio novità, or only when you ask): your profile without health notes, the recorded data except the Archive cards, the chosen topics and the titles of the news already found, to look for news that concerns you about taxes, health insurance, insurance, offers and more.</li>
+<li><b>Automatic memory</b> (on by default, can be turned off in Settings › AI assistant): when a conversation has been idle for a few minutes or you leave it, its new messages, the previous summary and the recorded data, health notes included but without documents, are sent so that Vince can summarise it, remember what matters and keep its memory in order. At most once a day, if the data has changed, and when you tap "Aggiorna ora" (Update now) in the Profile, all recorded data is sent to write the overview of your situation. With "Rileggi e riordina adesso" (Reread and reorganise now, in Settings › AI assistant) Vince rereads all conversations in the same way. "Aggiorna ora" and "Rileggi e riordina adesso" also work with automatic memory turned off.</li>
+</ul>
+<p><b>Web search.</b> When needed, searching and reading web pages is done by Anthropic's servers, not by your device. To get results that fit where you live, an approximate location is given: the country and the canton or region and the municipality in your profile. The websites consulted don't receive your profile. Web search in the chat can be turned off in Settings › AI assistant.</p>
+<p><b>Never sent</b>: the files of documents you don't have analysed or attach, the balance history, the settings, the Interactive Brokers token and what Vince writes to Reminders and Calendar. The key is used only to identify you to Anthropic.</p>
+<p>Requests go straight from your device to Anthropic with your key: we don't see them. The terms of your Anthropic account and <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a> apply; data may be processed in the United States. According to Anthropic, API request data is deleted within 30 days, except in special cases such as violations of its usage policies. Anthropic bills the costs to your account; the app shows an estimate.</p>
+<p>The key stays only in the device's keychain: it doesn't go to iCloud, isn't in backups and never reaches us. That's why it has to be entered on each device.</p>
+
+<h2>5. Other services the app uses</h2>
+<ul>
+<li><b>Apple</b>: iCloud and iCloud Drive for syncing and copies; iCloud notifies the device when there is new data, without sending its content. Document scanning and text reading happen on the device.</li>
+<li><b>Exchange rates</b>: to convert currencies, the app downloads the European Central Bank's public rates from the Frankfurter service (frankfurter.app). The request contains only the list of currencies, no personal data.</li>
+<li><b>Interactive Brokers</b> (optional): if you link an account with your token and your Flex Query, the app downloads your statement read-only, straight from Interactive Brokers. Only the token and the query number are sent; the token stays in the device's keychain.</li>
+<li><b>Bank logos</b> (optional, off by default): with "Loghi delle banche" (Bank logos) turned on, the app downloads the logo of the banks it recognises from each bank's official website. The request contains no personal data and none of your accounts.</li>
+</ul>
+<p>As with any web page, these services receive the device's IP address. Links to sources open in Safari. If you chose to share analytics with app developers in the iPhone or iPad settings, Apple may show us aggregated statistics and crash reports, without data that identifies you.</p>
+
+<h2>6. Reminders, Calendar, notifications, photos and camera</h2>
+<p>Only if you turn on the link (Settings › Notifications and calendar), Vince puts the chosen deadlines and appointments in the "Vince" list in Reminders and in the "Vince" calendar, and reads only those. From there they go to your other devices through your iCloud, under Apple's rules: without Advanced Data Protection they are not end-to-end encrypted. You can leave out amounts and details or use discreet titles. Health notes, memory and documents never go to Reminders or Calendar.</p>
+<p>Notifications are created on the device. You pick the photos to import from the iOS picker: the app doesn't read your library. The camera is used only to scan documents. Files you send to Vince from other apps with Share stay in a folder on the device until the app imports them.</p>
+
+<h2>7. Other people's data</h2>
+<p>If you live with someone, you can add them as a second person: their name, date of birth and their things (accounts, assets, items, deadlines, documents) are handled like yours, on the device, in your iCloud and, with permission, sent to Anthropic. The same applies to other people who appear in your data, for example tenants. Enter other people's data only if you may do so, for example with their agreement.</p>
+
+<h2>8. When you write to us</h2>
+<p>If you send us an email, including from Settings › Help and privacy, we receive what it contains: your email address, the text and any attachments. Please don't send us your key, passwords or documents: we don't need them to help you.</p>
+<p>We use this data only to answer you. We delete it when it's no longer needed, at the latest two years after the last exchange, unless the law requires otherwise. Emails go through our email provider.</p>
+
+<h2>9. What we don't do</h2>
+<p>No ads, no profiling, no analytics tools in the app, no tracking across apps and websites, no selling or sharing of data.</p>
+
+<h2>10. How long, and how to delete your data</h2>
+<p>Data stays until you delete it:</p>
+<ul>
+<li>in the app you can delete each item, or everything at once with "Elimina tutti i dati" (Delete all data, in Settings › Data and sync): it removes the data from this device and, with iCloud, from your iCloud and your other devices, together with Vince's entries in Reminders and Calendar; if you choose, also the key and the token;</li>
+<li>deleting the app removes the data and the remaining safety copies from the device;</li>
+<li>you can also delete the data in iCloud from Settings › your name › iCloud › Manage Storage › Vince;</li>
+<li>you delete the automatic copies in the Files app: iCloud Drive › Vince › "Vince – copie";</li>
+<li>manual backups are deleted wherever you saved them.</li>
+</ul>
+<p>Anthropic deletes requests as explained in section 4; we delete the emails you send us as explained in section 8.</p>
+
+<h2>11. Legal bases</h2>
+<p>Where the GDPR applies: data is sent to Anthropic only with your consent (Art. 6(1)(a)); for health notes this is explicit consent (Art. 9(2)(a)). You can withdraw it at any time, without affecting what has already been sent. We process email data to answer your requests and for our legitimate interest in providing support (Art. 6(1)(b) and (f)).</p>
+<p>In Switzerland, health notes are sensitive personal data: under the FADP too, they are sent only with your explicit consent.</p>
+
+<h2>12. Your rights</h2>
+<p>You can ask us to access, correct or delete your data, restrict its processing, receive it in a portable format and object to processing. You manage most of the data yourself, in the app and in iCloud: for example, "Esporta backup" gives you all your data in a file. For the rest, write to <a href="mailto:info@equilibrium.swiss">info@equilibrium.swiss</a>.</p>
+<p>You can also contact a data protection authority: in Switzerland, the Federal Data Protection and Information Commissioner (FDPIC); in the European Union, the authority of your country.</p>
+
+<h2>13. Children</h2>
+<p>Vince is intended for adults. The assistant requires an Anthropic account, which Anthropic's terms reserve for adults.</p>
+
+<h2>14. Security</h2>
+<p>Data in iCloud is protected by Apple's security measures, and health notes are end-to-end encrypted. The Anthropic key and the Interactive Brokers token stay in the device's keychain. You can lock the app with Face ID, Touch ID or the passcode (Settings › Privacy and lock). Manual backups are not encrypted: keep them somewhere safe.</p>
+
+<h2>15. Changes</h2>
+<p>If we change this policy, we update the date at the top; if something important changes, we also say so in the app.</p>
+<p class="meta">The Italian version of this policy is the reference version.</p>
+</main>
+<footer><p>Vince · Equilibrium Strategies Sagl · Via Calprino 19, 6900 Paradiso, Switzerland</p><p><a href="mailto:info@equilibrium.swiss">info@equilibrium.swiss</a> · <a href="../../en/support/">Support</a> · <a href="../../en/privacy/">Privacy</a></p></footer>
+</body>
+</html>
