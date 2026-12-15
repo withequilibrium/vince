@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>Privacy · Vince</title>
-<meta name="description" content="Privacy policy of the Vince app for iPhone and iPad.">
+<meta name="description" content="Privacy policy of the Vince app for iPhone, iPad and Mac.">
 <link rel="canonical" href="https://withequilibrium.github.io/vince/en/privacy/">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="icon" type="image/png" href="../../icon-512.png">
@@ -53,17 +53,18 @@ a:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius
 </header>
 <main id="main">
 <h1>Privacy policy</h1>
-<p class="meta">Vince app for iPhone and iPad · last updated: 8 December 2026</p>
+<p class="meta">Vince app for iPhone, iPad and Mac · last updated: 15 December 2026</p>
 
 <section class="box">
 <h2>In short</h2>
 <ul>
-<li>Your data stays on your iPhone or iPad and in your iCloud. We don't see it: we have no servers for your data and there's no account to create.</li>
+<li>Your data stays on your iPhone, iPad or Mac and in your iCloud. We don't see it: your archive never goes through any server of ours and there's no account to create.</li>
+<li>"Assistenti" (optional, from version 1.3, for now by invitation): if you connect Dot in ChatGPT, only the data you approve passes briefly through our relay, with data stored in Europe, and reaches the assistant you chose: item by item or, if you turn on "Rispondi da solo" (Answer by itself), only the data types you chose beforehand.</li>
 <li>The assistant uses Claude, Anthropic's AI, with your own key. Before any data leaves, Vince asks for your permission, and you can withdraw it at any time.</li>
 <li>Health notes are end-to-end encrypted in iCloud and are left out of the automatic copies.</li>
 <li>The Anthropic key and the Interactive Brokers token stay only in the device's keychain.</li>
 <li>No ads, no usage statistics, no tracking.</li>
-<li>We receive data only if you write to us.</li>
+<li>We receive data only if you write to us or use "Assistenti": in that case only what you approve, item by item or beforehand with "Rispondi da solo", for the time needed to deliver it.</li>
 </ul>
 </section>
 
@@ -72,7 +73,7 @@ a:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius
 <p>This policy explains which data the Vince app processes and how, under the Swiss Federal Act on Data Protection (FADP) and the EU General Data Protection Regulation (GDPR). The app is in Italian: paths such as "Impostazioni › Assistente AI" (Settings › AI assistant) are reached from the app's Menu.</p>
 
 <h2>2. Data on your device</h2>
-<p>Vince stores on your iPhone or iPad what you enter and what it reads from your documents:</p>
+<p>Vince stores on your iPhone, iPad or Mac what you enter and what it reads from your documents:</p>
 <ul>
 <li>your profile: name, date of birth, citizenship, where you live, family, work and income, pension, health insurance and, if you write them, health notes;</li>
 <li>accounts with their balances and balance history, homes and other properties (with address, mortgage and tenants) and other assets;</li>
@@ -81,8 +82,8 @@ a:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius
 <li>conversations with Vince, with their attachments, and the facts Vince keeps in memory;</li>
 <li>the news found by the Observatory ("Osservatorio novità") and your settings.</li>
 </ul>
-<p>The text of documents, including photographed or scanned ones, is read on the device. If you turn on the app lock with Face ID, Touch ID or the passcode, iOS does the recognition: the app never receives any biometric data.</p>
-<p>Before an update that changes the data format, and before a restore, an import or "Delete all data", the app makes a safety copy of the database on the device and keeps the last five. As with any app, data on the device is part of the iPhone or iPad backup, if you have it turned on; the key and the token are not.</p>
+<p>The text of documents, including photographed or scanned ones, is read on the device. If you turn on the app lock with Face ID, Touch ID or the passcode, the system (iOS or macOS) does the recognition: the app never receives any biometric data.</p>
+<p>Before an update that changes the data format, and before a restore, an import or "Delete all data", the app makes a safety copy of the database on the device and keeps the last five. As with any app, data on the device is part of the device backup, if you have it turned on; the key and the token are not.</p>
 
 <h2>3. Data in your iCloud</h2>
 <p>If iCloud is turned on on the device, Vince syncs its whole database with the app's private database in your iCloud, tied to your Apple Account, and from there with your other devices signed in with the same Apple Account. Without iCloud, data stays only on the device.</p>
@@ -91,11 +92,11 @@ a:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius
 <li><b>Automatic copies.</b> Every day you use Vince, a full copy of the database goes to your iCloud Drive, in the "Vince – copie" folder (Files app › iCloud Drive › Vince). Vince keeps the last 14. The copies include document files but not health notes. If iCloud Drive is off, the copy stays on the device.</li>
 <li><b>Manual backup.</b> With "Esporta backup" (Export backup, in Settings › Data and sync) you create a file with all your data, not encrypted, and save it wherever you choose.</li>
 </ul>
-<p>We have no access to this data: it never goes through any server of ours. iCloud is an Apple service, governed by Apple's terms and <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</p>
+<p>We have no access to this data: your archive never goes through any server of ours. iCloud is an Apple service, governed by Apple's terms and <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</p>
 
 <h2>4. The assistant: what is sent to Anthropic</h2>
 <p>Vince's assistant uses Claude, the AI made by Anthropic PBC (United States), with a Claude API key that you create on Anthropic's website. Without a key the app still works: you enter and look up your data by hand.</p>
-<p><b>Permission first.</b> Before sending any data to Anthropic, Vince shows you which data is sent and when, and asks for your permission ("Consenti", Allow, or "Non ora", Not now). It asks before saving the key and, if you already used Vince with a key, once after the update. Like the key, permission applies to the device where you give it: on another iPhone or iPad, Vince asks again. You can withdraw it at any time in Settings › AI assistant ("Ritira il permesso", Withdraw permission), or remove the key: from then on, nothing is sent.</p>
+<p><b>Permission first.</b> Before sending any data to Anthropic, Vince shows you which data is sent and when, and asks for your permission ("Consenti", Allow, or "Non ora", Not now). It asks before saving the key and, if you already used Vince with a key, once after the update. Like the key, permission applies to the device where you give it: on another device, Vince asks again. You can withdraw it at any time in Settings › AI assistant ("Ritira il permesso", Withdraw permission), or remove the key: from then on, nothing is sent.</p>
 <p>With your permission, data is sent only in these cases:</p>
 <ul>
 <li><b>Chat with Vince, "Racconta a Vince" (Tell Vince) and the box that opens when you tap Vince</b>: what you write, the text and links you send it with Share and the documents you attach; your profile, health notes included; the data you have recorded (accounts and balances, homes, assets, income and expenses, deadlines, list and summaries of documents, document requests, memory, Archive cards, news found, conversation summaries and the overview); the documents Vince opens from the archive when it needs them to answer you. With "Compila con l'assistente" (Fill in with the assistant), during the initial setup, what you write and the data entered so far are sent.</li>
@@ -109,55 +110,74 @@ a:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius
 <p>Requests go straight from your device to Anthropic with your key: we don't see them. The terms of your Anthropic account and <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a> apply; data may be processed in the United States. According to Anthropic, API request data is deleted within 30 days, except in special cases such as violations of its usage policies. Anthropic bills the costs to your account; the app shows an estimate.</p>
 <p>The key stays only in the device's keychain: it doesn't go to iCloud, isn't in backups and never reaches us. That's why it has to be entered on each device.</p>
 
-<h2>5. Other services the app uses</h2>
+<h2>5. "Assistenti": Dot in ChatGPT (optional)</h2>
+<p>With "Assistenti" (Settings › Assistenti) you can connect to Vince an assistant you already use: for now Dot in ChatGPT (OpenAI). The assistant can ask Vince for information it needs for a task, and Vince can hand it a task, for example sending an email or communicating a new address. It is off until you turn it on, and for now it needs an invitation code.</p>
+<p><b>The relay.</b> Vince and the assistants don't talk directly: they go through a small service of ours, the "relay", which runs on Cloudflare (Cloudflare, Inc., United States). Data is stored in the European Union; requests may pass through Cloudflare servers outside the EU. When you turn on "Assistenti", Vince creates a space of yours on the relay, with no name or email: it is recognised only by a random key that stays in your devices' keychain (and in iCloud Keychain, if you use it). The relay keeps only a hash of the key.</p>
+<p><b>What reaches the relay, and when.</b> Only these reach it:</p>
+<ul>
+<li>the data you approve, item by item, when you answer an assistant's question or send it a task: you first see exactly what goes out, and it leaves only when you tap "Manda" (Send);</li>
+<li>if you turn on "Rispondi da solo" (Answer by itself; Settings › Assistenti, off by default): the answers Vince gives without asking you and the tasks prepared in chat that leave on their own, but only with the data types you put on "Da solo" (By itself), for example deadlines and dates. Types on "Chiedimi" (Ask me) wait for you and types on "Mai" (Never) don't leave; accounts and investments, income, taxes and documents cannot be put on "Da solo". Family members' data, identifiers such as IBANs, card numbers and the Swiss social security (AHV) number, anything about banks and accounts, and tasks prepared in a conversation where Vince read web pages, documents or attachments never leave on their own either. Everything sent is listed in "Cosa è uscito";</li>
+<li>the questions and outcomes the assistants write to Vince;</li>
+<li>the name you give each connected assistant, with the date it was connected and last used;</li>
+<li>if you allow notifications, the notification token of each of your devices: it is used to tell you when an assistant asks you something, finishes a task or connects. Notifications say only the assistant's name and what happened, without the data, and go through Apple's notification service.</li>
+</ul>
+<p>Passwords, PINs, access codes, the Anthropic key, the Interactive Brokers token and health notes: Vince never proposes them and blocks sending when it recognises them.</p>
+<p><b>To prepare an answer</b> Vince can use Claude (section 4), with the permission described there: the assistant's request and your recorded data are sent to Anthropic, without the health notes, the overall picture, the conversation summaries, the documents and cards about health, and the lines that mention health or contain passwords and codes, so that Vince can suggest which data to send. Nothing goes to the assistant until you approve it, except with "Rispondi da solo": then, to choose the data needed, only the assistant's question and the data of the types on "Da solo" are sent to Anthropic. Likewise, with "Aggiorna Vince" (Update Vince) the outcome written by the assistant is sent to Anthropic so that Vince can suggest the changes to apply; with "Rispondi da solo" the outcome of a task sent from that device is sent on its own. Without the Anthropic key you choose the data by hand; with "Rispondi da solo" Vince chooses it from the words of the question.</p>
+<p><b>How long.</b> The relay keeps content as briefly as possible: an answer is deleted 10 minutes after the assistant first reads it; a task when the assistant reports it finished, when you withdraw it, or after 7 days; questions and outcomes after at most 7 days; a space unused for 90 days is deleted with everything in it. "Elimina tutto dal tramite" (Delete everything from the relay) deletes your space and its content at once; "Scollega" (Disconnect) removes an assistant's access at once. The relay does not write content to its logs; Cloudflare processes IP addresses and technical request data as for any website.</p>
+<p><b>Afterwards, it's the assistant's.</b> What you send to an assistant is processed by its provider (OpenAI for Dot in ChatGPT) under the terms of your account with them, also in the United States. The relay asks the assistant not to save it in memory, but we cannot guarantee that. What an assistant writes to Vince stays text to read: it changes your data only if you tap "Applica" (Apply). The only exception is with "Rispondi da solo": when the assistant writes that it has finished a task sent from that device, Vince marks the task's deadline as done, with "Annulla" (Undo).</p>
+<p><b>Log.</b> In "Cosa è uscito" (What went out) Vince keeps a list of what was sent, to whom and when. It stays on your device (and in its backups) and does not go to the relay.</p>
+
+<h2>6. Other services the app uses</h2>
 <ul>
 <li><b>Apple</b>: iCloud and iCloud Drive for syncing and copies; iCloud notifies the device when there is new data, without sending its content. Document scanning and text reading happen on the device.</li>
 <li><b>Exchange rates</b>: to convert currencies, the app downloads the European Central Bank's public rates from the Frankfurter service (frankfurter.app). The request contains only the list of currencies, no personal data.</li>
 <li><b>Interactive Brokers</b> (optional): if you link an account with your token and your Flex Query, the app downloads your statement read-only, straight from Interactive Brokers. Only the token and the query number are sent; the token stays in the device's keychain.</li>
 <li><b>Bank logos</b> (optional, off by default): with "Loghi delle banche" (Bank logos) turned on, the app downloads the logo of the banks it recognises from each bank's official website. The request contains no personal data and none of your accounts.</li>
 </ul>
-<p>As with any web page, these services receive the device's IP address. Links to sources open in Safari. If you chose to share analytics with app developers in the iPhone or iPad settings, Apple may show us aggregated statistics and crash reports, without data that identifies you.</p>
+<p>As with any web page, these services receive the device's IP address. Links to sources open in Safari. If you chose to share analytics with app developers in the iPhone, iPad or Mac settings, Apple may show us aggregated statistics and crash reports, without data that identifies you.</p>
 
-<h2>6. Reminders, Calendar, notifications, photos and camera</h2>
+<h2>7. Reminders, Calendar, notifications, photos and camera</h2>
 <p>Only if you turn on the link (Settings › Notifications and calendar), Vince puts the chosen deadlines and appointments in the "Vince" list in Reminders and in the "Vince" calendar, and reads only those. From there they go to your other devices through your iCloud, under Apple's rules: without Advanced Data Protection they are not end-to-end encrypted. You can leave out amounts and details or use discreet titles. Health notes, memory and documents never go to Reminders or Calendar.</p>
-<p>Notifications are created on the device. You pick the photos to import from the iOS picker: the app doesn't read your library. The camera is used only to scan documents. Files you send to Vince from other apps with Share stay in a folder on the device until the app imports them.</p>
+<p>Notifications are created on the device, except those of "Assistenti" (section 5), which come through Apple's notification service without data. You pick the photos to import from the system picker: the app doesn't read your library. The camera is used only to scan documents. Files you send to Vince from other apps with Share stay in a folder on the device until the app imports them.</p>
 
-<h2>7. Other people's data</h2>
+<h2>8. Other people's data</h2>
 <p>If you live with someone, you can add them as a second person: their name, date of birth and their things (accounts, assets, items, deadlines, documents) are handled like yours, on the device, in your iCloud and, with permission, sent to Anthropic. The same applies to other people who appear in your data, for example tenants. Enter other people's data only if you may do so, for example with their agreement.</p>
 
-<h2>8. When you write to us</h2>
+<h2>9. When you write to us</h2>
 <p>If you send us an email, including from Settings › Help and privacy, we receive what it contains: your email address, the text and any attachments. Please don't send us your key, passwords or documents: we don't need them to help you.</p>
 <p>We use this data only to answer you. We delete it when it's no longer needed, at the latest two years after the last exchange, unless the law requires otherwise. Emails go through our email provider.</p>
 
-<h2>9. What we don't do</h2>
+<h2>10. What we don't do</h2>
 <p>No ads, no profiling, no analytics tools in the app, no tracking across apps and websites, no selling or sharing of data.</p>
 
-<h2>10. How long, and how to delete your data</h2>
+<h2>11. How long, and how to delete your data</h2>
 <p>Data stays until you delete it:</p>
 <ul>
 <li>in the app you can delete each item, or everything at once with "Elimina tutti i dati" (Delete all data, in Settings › Data and sync): it removes the data from this device and, with iCloud, from your iCloud and your other devices, together with Vince's entries in Reminders and Calendar; if you choose, also the key and the token;</li>
-<li>deleting the app removes the data and the remaining safety copies from the device;</li>
+<li>"Elimina tutto dal tramite" (Delete everything from the relay, in Settings › Assistenti) deletes your space on the relay and its content at once; "Scollega" (Disconnect) removes an assistant's access at once;</li>
+<li>deleting the app removes the data and the remaining safety copies from the device; the space on the relay, if any, is deleted by itself after 90 days without use;</li>
 <li>you can also delete the data in iCloud from Settings › your name › iCloud › Manage Storage › Vince;</li>
 <li>you delete the automatic copies in the Files app: iCloud Drive › Vince › "Vince – copie";</li>
 <li>manual backups are deleted wherever you saved them.</li>
 </ul>
-<p>Anthropic deletes requests as explained in section 4; we delete the emails you send us as explained in section 8.</p>
+<p>Anthropic deletes requests as explained in section 4; the relay deletes data as explained in section 5; we delete the emails you send us as explained in section 9.</p>
 
-<h2>11. Legal bases</h2>
+<h2>12. Legal bases</h2>
 <p>Where the GDPR applies: data is sent to Anthropic only with your consent (Art. 6(1)(a)); for health notes this is explicit consent (Art. 9(2)(a)). You can withdraw it at any time, without affecting what has already been sent. We process email data to answer your requests and for our legitimate interest in providing support (Art. 6(1)(b) and (f)).</p>
+<p>"Assistenti": data is sent to the relay and to the assistant only with your consent, item by item or, with "Rispondi da solo", beforehand for the data types you choose (Art. 6(1)(a)); on the relay we process it only to deliver it to the assistant you chose, and delete it as explained in section 5. Cloudflare provides the service to us as a processor.</p>
 <p>In Switzerland, health notes are sensitive personal data: under the FADP too, they are sent only with your explicit consent.</p>
 
-<h2>12. Your rights</h2>
+<h2>13. Your rights</h2>
 <p>You can ask us to access, correct or delete your data, restrict its processing, receive it in a portable format and object to processing. You manage most of the data yourself, in the app and in iCloud: for example, "Esporta backup" gives you all your data in a file. For the rest, write to <a href="mailto:info@equilibrium.swiss">info@equilibrium.swiss</a>.</p>
 <p>You can also contact a data protection authority: in Switzerland, the Federal Data Protection and Information Commissioner (FDPIC); in the European Union, the authority of your country.</p>
 
-<h2>13. Children</h2>
+<h2>14. Children</h2>
 <p>Vince is intended for adults. The assistant requires an Anthropic account, which Anthropic's terms reserve for adults.</p>
 
-<h2>14. Security</h2>
-<p>Data in iCloud is protected by Apple's security measures, and health notes are end-to-end encrypted. The Anthropic key and the Interactive Brokers token stay in the device's keychain. You can lock the app with Face ID, Touch ID or the passcode (Settings › Privacy and lock). Manual backups are not encrypted: keep them somewhere safe.</p>
+<h2>15. Security</h2>
+<p>Data in iCloud is protected by Apple's security measures, and health notes are end-to-end encrypted. The Anthropic key and the Interactive Brokers token stay in the device's keychain. You can lock the app with Face ID, Touch ID or the passcode (Settings › Privacy and lock). Manual backups are not encrypted: keep them somewhere safe. On the relay, space keys are stored only as a hash, and assistants' connections are revoked at once with "Scollega".</p>
 
-<h2>15. Changes</h2>
+<h2>16. Changes</h2>
 <p>If we change this policy, we update the date at the top; if something important changes, we also say so in the app.</p>
 <p class="meta">The Italian version of this policy is the reference version.</p>
 </main>
